@@ -584,7 +584,7 @@ def cmd_start(args):
         tocar_som_conclusao()
         return 0
     if descartado:
-        imprimir_desfazer(f"Tempo descartado: {nome_atividade}")
+        CONSOLA.print(f"[{COR_DIM}]✗ Tempo descartado: {nome_atividade}[/{COR_DIM}]")
         return 0
     return 0
 
@@ -862,7 +862,7 @@ def executar_timer_ao_vivo(nome_atividade):
             f"[{COR_DIM}]({ini.strftime('%H:%M')}–{fim.strftime('%H:%M')})[/{COR_DIM}]"
         )
     if descartado:
-        return f"[{COR_ERRO}]↶[/{COR_ERRO}] Tempo descartado: {nome_atividade}"
+        return f"[{COR_DIM}]✗ Tempo descartado: {nome_atividade}[/{COR_DIM}]"
     return ""
 
 
